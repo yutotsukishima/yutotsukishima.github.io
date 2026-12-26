@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: FlickLab サポートページ / Support Page (JA)
+    url: https://yutotsukishima.github.io/flicklab/support/
+    about: よくある質問や基本ガイドを確認する / Check FAQ and basic guide (Japanese)
+  - name: FlickLab Support Page (EN)
+    url: https://yutotsukishima.github.io/flicklab/en/support/
+    about: Check FAQ and basic guide (English)
+  - name: FlickLab プライバシーポリシー / Privacy Policy
+    url: https://yutotsukishima.github.io/flicklab/privacy/
+    about: 個人データの取り扱いについて / Privacy practices

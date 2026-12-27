@@ -1,5 +1,8 @@
 blank_issues_enabled: true
 contact_links:
+  - name: お問い合わせフォーム / Contact Form (Google Forms・ログイン不要 / No login required)
+    url: https://docs.google.com/forms/d/e/1FAIpQLSdSu6klYp_C17qYa4hJWafqZzcJBGPkfvyCG2QY9m9k9D86Mg/viewform
+    about: GitHub アカウント不要で非公開に問い合わせる / Contact privately without a GitHub account
   - name: FlickLab サポートページ / Support Page (JA)
     url: https://yutotsukishima.github.io/flicklab/support/
     about: よくある質問や基本ガイドを確認する / Check FAQ and basic guide (Japanese)

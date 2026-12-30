@@ -10,7 +10,7 @@ assignees: ''
 > This issue is public. Please do not include personal or confidential information (name, email address, street address, phone number, passwords, etc.).
 
 ## 対象アプリ / App
-- FlickLab（フリック入力練習 - FlickLab / Flick Input Training: FlickLab）
+- FlickLab（フリック入力練習 - FlickLab / FlickLab: Japanese Flick Drill）
 
 ## ご利用環境（任意） / Environment (Optional)
 - OS / バージョン / OS & Version: 

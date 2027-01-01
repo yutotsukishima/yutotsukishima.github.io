@@ -35,7 +35,7 @@
       <p class="lead">
         App: FlickLab: Japanese Flick Drill (Home screen name: FlickLab / Japanese store name: フリック入力練習 - FlickLab)
       </p>
-      <p class="meta">Operator: FlickLab Developer / Effective: December 27, 2026 / Last Updated: December 30, 2026</p>
+      <p class="meta">Operator: FlickLab Developer / Effective: December 27, 2026 / Last Updated: January 1, 2027</p>
     </section>
 
     <section class="card">
@@ -61,16 +61,16 @@
     </section>
 
     <section class="card">
-      <h2>3. Clipboard Access</h2>
+      <h2>3. Clipboard and Backup File Access</h2>
       <p>
-        The App accesses your device clipboard only when you explicitly tap the following actions:
+        The App accesses your device clipboard or the OS file picker/saver only when you explicitly perform the following actions:
       </p>
       <ul>
-        <li><strong>Backup / Restore in Settings</strong>: Copies or pastes your local backup data.</li>
-        <li><strong>Copying app version, license text, or external URLs</strong>: Writes the requested text to the clipboard only when you explicitly tap a copy action.</li>
+        <li><strong>Copying app version, license text, or external URLs</strong>: Writes the requested text to the clipboard only when you explicitly tap a copy action (the App does not read from your clipboard).</li>
+        <li><strong>Backup / Restore in Settings</strong>: Exports your local data as a <code>.json.gz</code> file or reads a backup file you explicitly select to restore.</li>
       </ul>
       <p>
-        Clipboard contents are never sent to the developer or any external server.
+        None of this data is automatically sent to the developer or any external server.
       </p>
     </section>
 
